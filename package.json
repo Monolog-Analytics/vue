@@ -1,5 +1,5 @@
 {
-  "name": "@monolog/vue",
+  "name": "@monolog-analytics/vue",
   "version": "0.1.0",
   "description": "Monolog analytics – Vue 3 plugin",
   "type": "module",
